@@ -1,0 +1,17 @@
+.card {
+    background-color: #a2cab7;
+    border-radius: 12px;
+    padding: 16px;
+    color: rgb(41, 41, 41);
+    margin-bottom: 12px;
+    }
+
+.danger {
+    color: var(--red-danger);
+    font-weight: bold;
+}
+
+.safe {
+    color: var(--blue-safe);
+    font-weight: bold;
+}
